@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "skills": {
+    "kb-bank-styles": {
+      "source": "ParkYoungWoong/skills",
+      "sourceType": "github",
+      "computedHash": "71ae46c9c7ea9e36a8443704bd36b27cd6e6a63b3b9b249fbd8ea4f6a6209f23"
+    },
+    "react-vite-scaffold": {
+      "source": "ParkYoungWoong/skills",
+      "sourceType": "github",
+      "computedHash": "47e69a64d97fbc9daf15c3224b43f70b9e3336ff1b7767a02985a8d6bf455b7a"
+    },
+    "react-vite-to-next-migration": {
+      "source": "ParkYoungWoong/skills",
+      "sourceType": "github",
+      "computedHash": "174b94435d4d14b3145d94c9f5c79961cdb1133df10b3c43d67491531c61cf78"
+    }
+  }
+}
